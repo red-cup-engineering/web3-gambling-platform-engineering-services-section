@@ -1,8 +1,8 @@
 ---
 name: forecasting-weather-markets
-description: Records the house forecast on each configured Kalshi weather market daily and score settled ones once. Use when asked to record the house forecast on each configured Kalshi weather market daily and score settled ones once.
+description: "Record the daily forecast for each configured Kalshi weather market."
 ---
 
-# Forecasting weather markets
+# Record the daily forecast for each configured Kalshi weather market
 
-Run `kalshi-weather-forecast` daily before the markets move and `kalshi-weather-score` after they settle; each forecast is scored once.
+Run `kalshi-weather-forecast` daily before the markets move and `kalshi-weather-score` after they settle. Each forecast is scored once.

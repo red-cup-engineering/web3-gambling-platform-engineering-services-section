@@ -1,11 +1,11 @@
 ---
 name: keeping-venue-account-custody
-description: Keeps a prediction-market venue account's credentials and balances in custody, observing positions and cash against the ledger without moving funds. Use when asked to keep a prediction-market venue account's credentials and balances in custody.
+description: "Keep a prediction market account's credentials and balances with the service responsible for that account."
 ---
 
-# Keeping venue account custody
+# Keep a prediction market account's credentials and balances with the service responsible for that account
 
-The account custodian of a prediction-market venue holds the account's credentials for the admitted executors and observes its cash and positions. It moves no funds and places no orders.
+The account custodian keeps credentials for approved executors and checks cash balances and positions. The custodian cannot move funds or place orders.
 
 1. Read the ledger's view of the venue account.
 2. Observe the venue's cash and positions.
